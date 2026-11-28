@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Q2 - Live Character Counter</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+        }
+        textarea {
+            width: 350px;
+            height: 100px;
+            padding: 10px;
+            font-size: 14px;
+            display: block;
+            margin-bottom: 10px;
+        }
+        #charCounter {
+            font-weight: bold;
+            display: inline-block;
+            padding: 4px 8px;
+            border-radius: 4px;
+        }
+        .yellow-warning {
+            background-color: yellow;
+            color: black;
+        }
+        .red-warning {
+            background-color: #ffe6e6;
+            color: red;
+        }
+        button {
+            display: block;
+            margin-top: 12px;
+            padding: 6px 14px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Live Character Counter</h2>
+
+    <textarea id="textBox" placeholder="Type here (max 100 characters)..."></textarea>
+    <div id="charCounter">Remaining characters: 100</div>
+    <button id="resetBtn">Reset</button>
+
+    <script src="Q2.js"></script>
+</body>
+</html>

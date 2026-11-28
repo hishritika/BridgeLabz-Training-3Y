@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Q7 - Mouse Path & Coordinates Logger</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+        }
+        #trackingBox {
+            width: 400px;
+            height: 400px;
+            border: 2px solid #333;
+            background-color: #f9fafb;
+            position: relative;
+            overflow: hidden;
+            cursor: crosshair;
+        }
+        #coordsDisplay {
+            margin-top: 12px;
+            font-weight: bold;
+            font-size: 15px;
+        }
+        .red-dot {
+            width: 10px;
+            height: 10px;
+            background-color: red;
+            border-radius: 50%;
+            position: absolute;
+            transform: translate(-50%, -50%);
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Mouse Coordinates Logger</h2>
+    <p>Move your mouse inside the box to see live coordinates. Double-click to drop a red dot.</p>
+
+    <div id="trackingBox"></div>
+    <p id="coordsDisplay">clientX: 0, clientY: 0</p>
+
+    <script src="Q7.js"></script>
+</body>
+</html>

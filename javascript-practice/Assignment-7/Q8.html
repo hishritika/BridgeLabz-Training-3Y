@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Q8 - Custom Dropdown</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+        }
+        .dropdown {
+            position: relative;
+            display: inline-block;
+            width: 220px;
+        }
+        .dropdown-btn {
+            width: 100%;
+            padding: 10px 12px;
+            font-size: 14px;
+            text-align: left;
+            background-color: #f4f4f4;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .dropdown-menu {
+            display: none;
+            list-style: none;
+            margin: 4px 0 0 0;
+            padding: 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            background-color: #ffffff;
+            position: absolute;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        .dropdown-menu li {
+            padding: 10px 12px;
+            cursor: pointer;
+        }
+        .dropdown-menu li:hover {
+            background-color: #e5e7eb;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Custom JavaScript Dropdown</h2>
+
+    <div id="dropdownContainer" class="dropdown"></div>
+
+    <script src="Q8.js"></script>
+</body>
+</html>

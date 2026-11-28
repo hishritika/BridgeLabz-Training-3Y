@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Q6 - Real-Time Table Filter</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+        }
+        input {
+            width: 300px;
+            padding: 8px;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+        table {
+            width: 450px;
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #f4f4f4;
+        }
+        #noResultsMsg {
+            display: none;
+            color: red;
+            font-weight: bold;
+            margin-top: 12px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Student Records</h2>
+
+    <input type="text" id="searchInput" placeholder="Search by Name, Branch, or CGPA...">
+
+    <table id="studentTable">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Branch</th>
+                <th>CGPA</th>
+            </tr>
+        </thead>
+        <tbody id="studentTableBody">
+            <tr>
+                <td>Shritika</td>
+                <td>CSE</td>
+                <td>8.9</td>
+            </tr>
+            <tr>
+                <td>Aarav</td>
+                <td>IT</td>
+                <td>8.4</td>
+            </tr>
+            <tr>
+                <td>Priya</td>
+                <td>ECE</td>
+                <td>9.1</td>
+            </tr>
+            <tr>
+                <td>Rohan</td>
+                <td>CSE</td>
+                <td>7.8</td>
+            </tr>
+            <tr>
+                <td>Ananya</td>
+                <td>ME</td>
+                <td>8.2</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <p id="noResultsMsg">No results found</p>
+
+    <script src="Q6.js"></script>
+</body>
+</html>
