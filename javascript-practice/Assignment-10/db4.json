@@ -1,0 +1,26 @@
+{
+  "users": [
+    { "id": "1", "name": "Aarav Sharma", "email": "aarav@example.com" },
+    { "id": "2", "name": "Priya Verma", "email": "priya@example.com" },
+    { "id": "3", "name": "Rohan Kulkarni", "email": "rohan@example.com" },
+    { "id": "4", "name": "Sneha Nair", "email": "sneha@example.com" },
+    { "id": "5", "name": "Vikram Mehta", "email": "vikram@example.com" },
+    { "id": "6", "name": "Ananya Iyer", "email": "ananya@example.com" }
+  ],
+  "orders": [
+    { "id": "101", "userId": "1", "amount": 2499, "status": "delivered" },
+    { "id": "102", "userId": "2", "amount": 1299, "status": "shipped" },
+    { "id": "103", "userId": "3", "amount": 4599, "status": "processing" },
+    { "id": "104", "userId": "1", "amount": 899, "status": "delivered" },
+    { "id": "105", "userId": "4", "amount": 3199, "status": "delivered" },
+    { "id": "106", "userId": "5", "amount": 1750, "status": "shipped" },
+    { "id": "107", "userId": "6", "amount": 5200, "status": "processing" }
+  ],
+  "products": [
+    { "id": "1", "name": "Wireless Keyboard", "price": 3499 },
+    { "id": "2", "name": "Ergonomic Mouse", "price": 1299 },
+    { "id": "3", "name": "Bluetooth Headphones", "price": 5999 },
+    { "id": "4", "name": "USB-C Multiport Hub", "price": 1899 },
+    { "id": "5", "name": "Laptop Stand", "price": 1499 }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "timetable": [
+    {
+      "id": "1",
+      "day": "Monday",
+      "subject": "Design and Analysis of Algorithms",
+      "faculty": "Dr. Rajesh Kulkarni",
+      "time": "09:30 AM - 10:30 AM"
+    },
+    {
+      "id": "2",
+      "day": "Monday",
+      "subject": "Machine Learning",
+      "faculty": "Prof. Neha Deshmukh",
+      "time": "10:45 AM - 11:45 AM"
+    },
+    {
+      "id": "3",
+      "day": "Monday",
+      "subject": "Digital Forensics",
+      "faculty": "Prof. Amit Joshi",
+      "time": "01:00 PM - 02:00 PM"
+    },
+    {
+      "id": "4",
+      "day": "Tuesday",
+      "subject": "Full Stack Web Development",
+      "faculty": "Prof. Sneha Patil",
+      "time": "10:00 AM - 12:00 PM"
+    },
+    {
+      "id": "5",
+      "day": "Wednesday",
+      "subject": "Machine Learning Lab",
+      "faculty": "Prof. Neha Deshmukh",
+      "time": "02:00 PM - 04:00 PM"
+    },
+    {
+      "id": "6",
+      "day": "Thursday",
+      "subject": "Design and Analysis of Algorithms",
+      "faculty": "Dr. Rajesh Kulkarni",
+      "time": "11:00 AM - 12:00 PM"
+    },
+    {
+      "id": "7",
+      "day": "Friday",
+      "subject": "Digital Forensics Lab",
+      "faculty": "Prof. Amit Joshi",
+      "time": "09:30 AM - 11:30 AM"
+    },
+    {
+      "id": "8",
+      "day": "Friday",
+      "subject": "Full Stack Web Development",
+      "faculty": "Prof. Sneha Patil",
+      "time": "01:30 PM - 02:30 PM"
+    }
+  ]
+}

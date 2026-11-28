@@ -1,0 +1,40 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "ABC User",
+      "email": "abc@gmail.com",
+      "password": "password123"
+    },
+    {
+      "id": "2",
+      "name": "Aarav Sharma",
+      "email": "aarav@gmail.com",
+      "password": "aarav2026"
+    },
+    {
+      "id": "3",
+      "name": "Priya Verma",
+      "email": "priya@gmail.com",
+      "password": "priya2026"
+    },
+    {
+      "id": "4",
+      "name": "Rohan Kulkarni",
+      "email": "rohan@gmail.com",
+      "password": "rohan2026"
+    },
+    {
+      "id": "5",
+      "name": "Sneha Nair",
+      "email": "sneha@gmail.com",
+      "password": "sneha2026"
+    },
+    {
+      "id": "6",
+      "name": "Vikram Mehta",
+      "email": "vikram@gmail.com",
+      "password": "vikram2026"
+    }
+  ]
+}

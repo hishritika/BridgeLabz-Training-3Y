@@ -1,0 +1,40 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Mechanical Keyboard",
+      "price": 3499,
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='130'><rect width='100%' height='100%' fill='%23dbeafe'/><text x='50%' y='50%' font-family='Arial' font-size='16' font-weight='bold' fill='%231e3a8a' text-anchor='middle' dominant-baseline='middle'>Keyboard</text></svg>"
+    },
+    {
+      "id": 2,
+      "name": "Ergonomic Wireless Mouse",
+      "price": 1299,
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='130'><rect width='100%' height='100%' fill='%23dcfce7'/><text x='50%' y='50%' font-family='Arial' font-size='16' font-weight='bold' fill='%23166534' text-anchor='middle' dominant-baseline='middle'>Wireless Mouse</text></svg>"
+    },
+    {
+      "id": 3,
+      "name": "Noise Cancelling Headphones",
+      "price": 5999,
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='130'><rect width='100%' height='100%' fill='%23fef3c7'/><text x='50%' y='50%' font-family='Arial' font-size='16' font-weight='bold' fill='%2392400e' text-anchor='middle' dominant-baseline='middle'>Headphones</text></svg>"
+    },
+    {
+      "id": 4,
+      "name": "USB-C Multiport Hub",
+      "price": 1899,
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='130'><rect width='100%' height='100%' fill='%23f3e8ff'/><text x='50%' y='50%' font-family='Arial' font-size='16' font-weight='bold' fill='%236b21a8' text-anchor='middle' dominant-baseline='middle'>USB-C Hub</text></svg>"
+    },
+    {
+      "id": 5,
+      "name": "Full HD 1080p Webcam",
+      "price": 2799,
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='130'><rect width='100%' height='100%' fill='%23ffe4e6'/><text x='50%' y='50%' font-family='Arial' font-size='16' font-weight='bold' fill='%239f1239' text-anchor='middle' dominant-baseline='middle'>HD Webcam</text></svg>"
+    },
+    {
+      "id": 6,
+      "name": "Aluminum Laptop Stand",
+      "price": 1499,
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='130'><rect width='100%' height='100%' fill='%23e0f2fe'/><text x='50%' y='50%' font-family='Arial' font-size='16' font-weight='bold' fill='%23075985' text-anchor='middle' dominant-baseline='middle'>Laptop Stand</text></svg>"
+    }
+  ]
+}
