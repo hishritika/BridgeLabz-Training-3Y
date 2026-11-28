@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Q7 - Search Courses</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+        }
+        main {
+            max-width: 720px;
+        }
+        .search-panel {
+            padding: 15px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            background-color: #f9fafb;
+            margin-bottom: 16px;
+        }
+        #searchInput {
+            padding: 8px 10px;
+            width: 300px;
+            margin-right: 8px;
+        }
+        button {
+            padding: 8px 14px;
+            cursor: pointer;
+        }
+        #courseCount {
+            font-weight: bold;
+            color: #1e3a8a;
+            margin-bottom: 15px;
+        }
+        .course-card {
+            border: 1px solid #cbd5e1;
+            border-left: 5px solid #2563eb;
+            border-radius: 6px;
+            padding: 14px 16px;
+            margin-bottom: 12px;
+            background-color: #ffffff;
+        }
+        .course-card h3 {
+            margin: 0 0 6px 0;
+            color: #0f172a;
+        }
+        .course-card p {
+            margin: 0;
+            color: #475569;
+            font-size: 14px;
+        }
+        footer {
+            margin-top: 20px;
+            font-size: 13px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Online Learning Course Catalog</h1>
+        <p>Search courses in real-time by title or keyword.</p>
+    </header>
+
+    <main>
+        <!-- Search & Clear Controls -->
+        <section class="search-panel" aria-label="Course Search Bar">
+            <label for="searchInput"><strong>Search:</strong></label>
+            <input type="text" id="searchInput" placeholder="Type course name (e.g., JavaScript, Python, SQL)...">
+            <button type="button" id="clearSearchBtn">Clear Search</button>
+        </section>
+
+        <!-- Dynamic Match Counter -->
+        <p id="courseCount">Showing 6 of 6 courses</p>
+
+        <!-- Course List (6 Course Items) -->
+        <section id="courseList" aria-label="Available Courses">
+            <article class="course-card">
+                <h3 class="course-title">Full Stack Web Development with JavaScript</h3>
+                <p class="course-desc">Learn HTML5, CSS3, modern JavaScript, and DOM manipulation from scratch.</p>
+            </article>
+
+            <article class="course-card">
+                <h3 class="course-title">Interactive UI Engineering with jQuery</h3>
+                <p class="course-desc">Master jQuery selectors, events, animations, and dynamic DOM updates.</p>
+            </article>
+
+            <article class="course-card">
+                <h3 class="course-title">Data Structures and Algorithms in Java</h3>
+                <p class="course-desc">Build problem-solving skills with arrays, trees, graphs, and dynamic programming.</p>
+            </article>
+
+            <article class="course-card">
+                <h3 class="course-title">Python for Machine Learning</h3>
+                <p class="course-desc">Explore NumPy, Pandas, Naive Bayes classification, and supervised learning models.</p>
+            </article>
+
+            <article class="course-card">
+                <h3 class="course-title">Relational Databases and SQL Mastery</h3>
+                <p class="course-desc">Design normalized schemas and write optimized SQL queries and joins.</p>
+            </article>
+
+            <article class="course-card">
+                <h3 class="course-title">Version Control with Git and GitHub</h3>
+                <p class="course-desc">Manage branches, commits, pull requests, and collaborative team workflows.</p>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>Assignment 9 - Q7 Search Courses</p>
+    </footer>
+
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="Q7.js"></script>
+</body>
+</html>

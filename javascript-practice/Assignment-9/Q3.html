@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Q3 - Interactive FAQ</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+        }
+        main {
+            max-width: 600px;
+        }
+        .faq-item {
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            margin-bottom: 12px;
+            overflow: hidden;
+        }
+        .faq-question {
+            margin: 0;
+            padding: 12px 15px;
+            background-color: #f3f4f6;
+            color: #111827;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .faq-answer {
+            display: none;
+            padding: 12px 15px;
+            background-color: #ffffff;
+            border-top: 1px solid #ddd;
+        }
+        .faq-answer p {
+            margin-top: 0;
+            color: #333;
+        }
+        .answer-input {
+            width: 100%;
+            padding: 8px;
+            box-sizing: border-box;
+            border: 1px solid #bbb;
+            border-radius: 4px;
+        }
+        footer {
+            margin-top: 20px;
+            font-size: 13px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Interactive FAQ Section</h1>
+        <p>Click a question to view its answer, or double-click any question to collapse all answers.</p>
+    </header>
+
+    <main>
+        <section aria-label="Frequently Asked Questions">
+            <!-- FAQ Item 1 -->
+            <article class="faq-item">
+                <h2 class="faq-question">1. What is jQuery used for?</h2>
+                <div class="faq-answer">
+                    <p>jQuery simplifies HTML DOM manipulation, event handling, CSS animations, and AJAX interactions.</p>
+                    <input type="text" class="answer-input" placeholder="Write a personal note or follow-up query...">
+                </div>
+            </article>
+
+            <!-- FAQ Item 2 -->
+            <article class="faq-item">
+                <h2 class="faq-question">2. What does $(document).ready() do?</h2>
+                <div class="faq-answer">
+                    <p>It ensures that jQuery code runs only after the entire HTML DOM has finished loading.</p>
+                    <input type="text" class="answer-input" placeholder="Write a personal note or follow-up query...">
+                </div>
+            </article>
+
+            <!-- FAQ Item 3 -->
+            <article class="faq-item">
+                <h2 class="faq-question">3. How does .toggle() work in jQuery?</h2>
+                <div class="faq-answer">
+                    <p>The .toggle() method switches an element between visible and hidden states on each trigger.</p>
+                    <input type="text" class="answer-input" placeholder="Write a personal note or follow-up query...">
+                </div>
+            </article>
+
+            <!-- FAQ Item 4 -->
+            <article class="faq-item">
+                <h2 class="faq-question">4. What is the difference between focus and blur events?</h2>
+                <div class="faq-answer">
+                    <p>The focus event fires when an input field becomes active, while blur fires when it loses focus.</p>
+                    <input type="text" class="answer-input" placeholder="Write a personal note or follow-up query...">
+                </div>
+            </article>
+
+            <!-- FAQ Item 5 -->
+            <article class="faq-item">
+                <h2 class="faq-question">5. Why use semantic HTML5 elements?</h2>
+                <div class="faq-answer">
+                    <p>Semantic tags like header, main, section, and

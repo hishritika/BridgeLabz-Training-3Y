@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Q9 - Multi-JQuery Widgets</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 30px; }
+        main { max-width: 780px; }
+        .version-badge {
+            display: inline-block;
+            padding: 6px 12px;
+            background-color: #eff6ff;
+            border: 1px solid #2563eb;
+            border-radius: 4px;
+            color: #1e3a8a;
+            font-size: 13px;
+            font-weight: bold;
+            margin-bottom: 18px;
+        }
+        section { margin-bottom: 24px; }
+        .carousel-container {
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 18px;
+            background-color: #f8fafc;
+        }
+        .carousel-slide {
+            display: none;
+            padding: 14px;
+            background-color: #ffffff;
+            border-left: 5px solid #2563eb;
+            border-radius: 4px;
+            margin-bottom: 12px;
+        }
+        .carousel-slide.current-slide { display: block; }
+        .carousel-controls button, .notification-bar button {
+            padding: 7px 14px;
+            margin-right: 8px;
+            cursor: pointer;
+        }
+        .widgets-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 14px;
+        }
+        .widget-card {
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            padding: 15px;
+            background-color: #ffffff;
+            cursor: pointer;
+        }
+        .widget-card.active-widget {
+            background-color: #fef08a;
+            border: 2px solid #eab308;
+        }
+        .widget-card h3 { margin: 0 0 6px 0; font-size: 16px; color: #0f172a; }
+        .widget-card p { margin: 0; font-size: 13px; color: #475569; }
+        .custom-tooltip {
+            position: absolute;
+            background-color: #1e293b;
+            color: #ffffff;
+            padding: 6px 10px;
+            border-radius: 4px;
+            font-size: 12px;
+            pointer-events: none;
+            z-index: 1000;
+            display: none;
+        }
+        .modal-backdrop {
+            display: none;
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background-color: rgba(15, 23, 42, 0.55);
+            z-index: 900;
+        }
+        .modal-box {
+            background-color: #ffffff;
+            width: 380px;
+            margin: 120px auto;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        footer { margin-top: 20px; font-size: 13px; color: #666; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Multi-jQuery Dashboard Widgets</h1>
+        <p>Running two jQuery versions simultaneously using <code>jQuery.noConflict()</code>.</p>
+        <div id="versionStatus" class="version-badge">Detecting jQuery versions...</div>
+    </header>
+
+    <main>
+        <!-- 1. Carousel Slider (jQuery Version 1) -->
+        <section class="carousel-container" aria-label="Announcements Carousel">
+            <h2>1. Dashboard Announcements Carousel (jQuery v1)</h2>
+            <article class="carousel-slide current-slide">
+                <h3>Slide 1: System Status Operational</h3>
+                <p>All cloud microservices and API gateways are running at 99.98% uptime.</p>
+            </article>
+            <article class="carousel-slide">
+                <h3>Slide 2: Q4 Sprint Planning</h3>
+                <p>Team sprint review is scheduled for Monday at 10:30 AM.</p>
+            </article>
+            <article class="carousel-slide">
+                <h3>Slide 3: Security Patch Applied</h3>
+                <p>Two-factor authentication is now active across all admin accounts.</p>
+            </article>
+            <article class="carousel-slide">
+                <h3>Slide 4: New Analytics Module</h3>
+                <p>Real-time traffic metrics are now available in the Analytics widget.</p>
+            </article>
+            <article class="carousel-slide">
+                <h3>Slide 5: Backup Completed</h3>
+                <p>Automated nightly database snapshots completed without warnings.</p>
+            </article>
+            <div class="carousel-controls">
+                <button type="button" id="prevSlideBtn">Previous Slide</button>
+                <button type="button" id="nextSlideBtn">Next Slide</button>
+            </div>
+        </section>
+
+        <!-- 2. Notification Modal Trigger (jQuery Version 2) -->
+        <section class="notification-bar" aria-label="Notifications">
+            <h2>2. Notification Alerts Modal (jQuery v2)</h2>
+            <button type="button" id="openModalBtn">Open Notification Popup</button>
+        </section>
+
+        <!-- 3 & 4. Dashboard Widgets (Active Highlight via v1, Hover Tooltips via v2) -->
+        <section aria-label="Dashboard Widgets">
+            <h2>3. Interactive Widgets (Click to Highlight via v1 | Hover for Tooltip via v2)</h2>
+            <p id="activeWidgetLabel"><strong>Active Widget:</strong> Sales Overview</p>
+            <div class="widgets-grid">
+                <article class="widget-card active-widget" data-tooltip="Displays daily revenue and order growth">
+                    <h3>Sales Overview</h3>
+                    <p>Total Revenue: ₹1,45,000</p>
+                </article>
+                <article class="widget-card" data-tooltip="Tracks active users currently online">
+                    <h3>Active Users</h3>
+                    <p>Online Now: 1,280 Users</p>
+                </article>
+                <article class="widget-card" data-tooltip="Shows pending customer support tickets">
+                    <h3>Support Tickets</h3>
+                    <p>Open Tickets: 14 Pending</p>
+                </article>
+                <article class="widget-card" data-tooltip="Monitors server CPU and memory load">
+                    <h3>Server Health</h3>
+                    <p>CPU Load: 32% (Healthy)</p>
+                </article>
+                <article class="widget-card" data-tooltip="Lists scheduled deployments and builds">
+                    <h3>Recent Deployments</h3>
+                    <p>Latest Build: v2.4.1 Passed</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- Notification Modal Popup -->
+    <div id="notificationModal" class="modal-backdrop" role="dialog" aria-modal="true">
+        <div class="modal-box">
+            <h3>Dashboard Notifications</h3>
+            <p><strong>Alert 1:</strong> Server backup completed successfully.</p>
+            <p><strong>Alert 2:</strong> 3 new team members joined the workspace.</p>
+            <button type="button" id="closeModalBtn">Close Popup</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>Assignment 9 - Q9 Multi-JQuery Widgets</p>
+    </footer>
+
+    <!-- Load jQuery Version 1 (1.12.4) and bind to jq1 -->
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script>const jq1 = jQuery.noConflict(true);</script>
+
+    <!-- Load jQuery Version 2 (3.7.1) and bind to jq2 -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script>const jq2 = jQuery.noConflict(true);</script>
+
+    <script src="Q9.js"></script>
+</body>
+</html>

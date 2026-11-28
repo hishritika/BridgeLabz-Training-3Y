@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Q4 - Special Offer Banner</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+        }
+        main {
+            max-width: 650px;
+        }
+        section {
+            margin-bottom: 25px;
+        }
+        /* Auto-rotating spotlight banner container */
+        .rotator-box {
+            border: 2px solid #2563eb;
+            border-radius: 6px;
+            padding: 18px;
+            background-color: #eff6ff;
+            min-height: 70px;
+        }
+        .rotate-slide {
+            display: none;
+        }
+        .rotate-slide.active-slide {
+            display: block;
+        }
+        /* Control buttons */
+        .controls {
+            margin-bottom: 15px;
+        }
+        button {
+            padding: 7px 12px;
+            margin-right: 8px;
+            margin-bottom: 6px;
+            cursor: pointer;
+        }
+        /* Individual promotional banners */
+        .offer-banner {
+            border: 1px solid #ccc;
+            border-left: 5px solid #16a34a;
+            border-radius: 5px;
+            padding: 12px 15px;
+            margin-bottom: 10px;
+            background-color: #f9fafb;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .offer-banner p {
+            margin: 0;
+        }
+        footer {
+            margin-top: 20px;
+            font-size: 13px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Special Offer Banners</h1>
+        <p>Dynamic promotional banners using jQuery hide, show, slide, fade, and auto-rotation.</p>
+    </header>
+
+    <main>
+        <!-- Scenario 5: Auto-Rotating Spotlight Banners (Every 5 Seconds) -->
+        <section aria-label="Auto Rotating Spotlight Offers">
+            <h2>Featured Spotlight (Auto-Rotates Every 5s)</h2>
+            <div class="rotator-box">
+                <article class="rotate-slide active-slide">
+                    <h3>Offer 1: Flat 50% OFF on Electronics</h3>
+                    <p>Use code <strong>TECH50</strong> at checkout before midnight.</p>
+                </article>
+                <article class="rotate-slide">
+                    <h3>Offer 2: Buy 1 Get 1 Free on Footwear</h3>
+                    <p>Valid on top sports and casual sneaker brands.</p>
+                </article>
+                <article class="rotate-slide">
+                    <h3>Offer 3: Free Express Delivery</h3>
+                    <p>Enjoy zero shipping charges on orders above ₹499.</p>
+                </article>
+                <article class="rotate-slide">
+                    <h3>Offer 4: Extra 15% Bank Cashback</h3>
+                    <p>Instant discount on all major credit and debit cards.</p>
+                </article>
+                <article class="rotate-slide">
+                    <h3>Offer 5: Weekend Flash Deal - ₹500 OFF</h3>
+                    <p>Applicable on home appliances and kitchen essentials.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Scenarios 1 to 4: Interactive Promotional Banners -->
+        <section aria-label="Manage Promotional Banners">
+            <h2>All Promotional Banners</h2>
+
+            <div class="controls">
+                <button type="button" id="showAllBtn">Show Hidden Banners</button>
+                <button type="button" id="slideUpBtn">Slide Up</button>
+                <button type="button" id="slideDownBtn">Slide Down</button>
+                <button type="button" id="fadeOutBtn">Fade Out</button>
+                <button type="button" id="fadeInBtn">Fade In</button>
+            </div>
+
+            <div id="bannerList">
+                <article class="offer-banner">
+                    <p><strong>Banner 1:</strong> Mega Diwali Sale - Up to 60% OFF!</p>
+                    <button type="button" class="hide-single-btn">Hide</button>
+                </article>
+
+                <article class="offer-banner">
+                    <p><strong>Banner 2:</strong> Student Discount - Flat 25% OFF on Laptops!</p>
+                    <button type="button" class="hide-single-btn">Hide</button>
+                </article>
+
+                <article class="offer-banner">
+                    <p><strong>Banner 3:</strong> Fashion Fiesta - Min 40% OFF on Winter Wear!</p>
+                    <button type="button" class="hide-single-btn">Hide</button>
+                </article>
+
+                <article class="offer-banner">
+                    <p><strong>Banner 4:</strong> Grocery Super Saver - ₹200 Cashback!</p>
+                    <button type="button" class="hide-single-btn">Hide</button>
+                </article>
+
+                <article class="offer-banner">
+                    <p><strong>Banner 5:</strong> First Order Special - Flat ₹150 OFF!</p>
+                    <button type="button" class="hide-single-btn">Hide</button>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Assignment 9 - Q4 Special Offer Banner</p>
+    </footer>
+
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="Q4.js"></script>
+</body>
+</html>

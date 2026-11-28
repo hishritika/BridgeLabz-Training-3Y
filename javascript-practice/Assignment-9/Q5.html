@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Q5 - Team Members Directory</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+        }
+        main {
+            max-width: 720px;
+        }
+        .toolbar {
+            margin-bottom: 18px;
+        }
+        button {
+            padding: 7px 12px;
+            cursor: pointer;
+        }
+        .department {
+            border: 2px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 16px;
+            margin-bottom: 20px;
+            background-color: #f8fafc;
+            cursor: pointer;
+        }
+        .dept-title {
+            margin-top: 0;
+            color: #1e3a8a;
+        }
+        .member-card {
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            padding: 14px;
+            margin-bottom: 12px;
+            background-color: #ffffff;
+            cursor: default;
+        }
+        /* Highlight applied to all members in a department via .children() */
+        .member-card.dept-highlight {
+            background-color: #dbeafe;
+        }
+        .manager {
+            display: inline-block;
+            margin: 0 12px 10px 0;
+            color: #0f172a;
+            cursor: pointer;
+            padding: 4px 8px;
+            background-color: #e2e8f0;
+            border-radius: 4px;
+        }
+        .direct-reports {
+            list-style: none;
+            padding-left: 15px;
+            margin: 8px 0 0 0;
+        }
+        .employee-item {
+            padding: 8px 10px;
+            margin-bottom: 6px;
+            border: 1px solid #e2e8f0;
+            border-radius: 4px;
+            background-color: #f9fafb;
+            cursor: pointer;
+        }
+        /* Highlight direct reports when manager is clicked */
+        .employee-item.report-highlight {
+            background-color: #fef08a;
+            border-color: #eab308;
+        }
+        /* Highlight selected random employee and its siblings */
+        .employee-item.selected-employee {
+            background-color: #bbf7d0;
+            border-color: #16a34a;
+            font-weight: bold;
+        }
+        .employee-item.sibling-highlight {
+            background-color: #fed7aa;
+            border-color: #f97316;
+        }
+        .employee-name {
+            display: block;
+            font-weight: 500;
+        }
+        .contact-info {
+            display: none;
+            margin-top: 5px;
+            font-size: 13px;
+            color: #2563eb;
+        }
+        footer {
+            margin-top: 20px;
+            font-size: 13px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Team Members Directory</h1>
+        <p>Click a department to highlight its members, click a manager for direct reports, hover an employee for contact info, or pick a random employee to highlight siblings.</p>
+    </header>
+
+    <main>
+        <div class="toolbar">
+            <button type="button" id="randomEmpBtn">Select Random Employee (Highlight Siblings)</button>
+        </div>
+
+        <!-- Department 1 -->
+        <section class="department" aria-label="Engineering Department">
+            <h2 class="dept-title">Engineering Department (Click Department)</h2>
+
+            <article class="member-card team-block">
+                <h3 class="manager">Manager: Rohan Verma (Engineering Lead)</h3>
+                <button type="button" class="toggle-team-btn">Collapse / Expand Team</button>
+
+                <ul class="direct-reports">
+                    <li class="employee-item">
+                        <span class="employee-name">Ananya Sharma - Frontend Developer</span>
+                        <div class="contact-info">Email: ananya@company.com | Phone: +91-9876543210</div>
+                    </li>
+                    <li class="employee-item">
+                        <span class="employee-name">Kabir Mehta - Backend Developer</span>
+                        <div class="contact-info">Email: kabir@company.com | Phone: +91-9876543211</div>
+                    </li>
+                    <li class="employee-item">
+                        <span class="employee-name">Sneha Nair - QA Automation Engineer</span>
+                        <div class="contact-info">Email: sneha@company.com | Phone: +91-98765

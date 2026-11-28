@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Q1 - Welcome Page Greeting</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+        }
+        main {
+            max-width: 500px;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+        #greetingText {
+            color: #1e3a8a;
+            cursor: pointer;
+            padding: 10px;
+            background-color: #eff6ff;
+            border-radius: 4px;
+        }
+        #welcomeMsg {
+            margin: 15px 0;
+            color: #333;
+        }
+        button {
+            padding: 8px 14px;
+            margin-right: 10px;
+            cursor: pointer;
+        }
+        footer {
+            margin-top: 20px;
+            font-size: 13px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Dynamic Welcome Portal</h1>
+    </header>
+
+    <main>
+        <section aria-label="Greeting Section">
+            <h2 id="greetingText" title="Click me for an alert">Loading greeting...</h2>
+            <p id="welcomeMsg">Welcome! Explore our dashboard, track your progress, and stay productive today.</p>
+        </section>
+
+        <section aria-label="Controls Section">
+            <button type="button" id="changeGreetingBtn">Change Greeting</button>
+            <button type="button" id="toggleWelcomeBtn">Toggle Welcome Message</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>Assignment 9 - jQuery DOM &amp; Events</p>
+    </footer>
+
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="Q1.js"></script>
+</body>
+</html>

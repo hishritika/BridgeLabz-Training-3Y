@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Q6 - Event Subscription Panel</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+        }
+        main {
+            max-width: 680px;
+        }
+        .add-section {
+            margin-bottom: 18px;
+            padding: 14px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            background-color: #f9fafb;
+        }
+        #newTopicInput {
+            padding: 8px;
+            width: 260px;
+            margin-right: 8px;
+        }
+        button {
+            padding: 7px 12px;
+            margin-right: 6px;
+            cursor: pointer;
+        }
+        /* Container where success messages are dynamically inserted */
+        #messageArea {
+            min-height: 24px;
+            margin-bottom: 15px;
+        }
+        .dynamic-success {
+            padding: 10px 14px;
+            background-color: #dcfce7;
+            border: 1px solid #16a34a;
+            color: #166534;
+            border-radius: 4px;
+            font-weight: bold;
+            margin: 6px 0;
+        }
+        .topic-card {
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            padding: 14px;
+            margin-bottom: 12px;
+            background-color: #ffffff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .topic-info h3 {
+            margin: 0 0 6px 0;
+            font-size: 16px;
+        }
+        .status-text {
+            font-size: 13px;
+            font-weight: bold;
+            color: #dc2626;
+        }
+        .status-text.active {
+            color: #16a34a;
+        }
+        footer {
+            margin-top: 20px;
+            font-size: 13px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Event Subscription Panel</h1>
+        <p>Manage your notification subscriptions, add custom topics, or remove existing topics.</p>
+    </header>
+
+    <main>
+        <!-- Add New Subscription Topic Form -->
+        <section class="add-section" aria-label="Add Subscription Topic">
+            <label for="newTopicInput"><strong>New Topic:</strong></label>
+            <input type="text" id="newTopicInput" placeholder="Enter topic name (e.g., Cloud Alerts)">
+            <button type="button" id="addTopicBtn">Add Topic</button>
+        </section>
+
+        <!-- Dynamic Success Message Container -->
+        <section id="messageArea" aria-live="polite" aria-label="Notification Feedback"></section>
+
+        <!-- Subscription Topics List (5 initial items) -->
+        <section id="topicsList" aria-label="Subscription Topics">
+            <article class="topic-card">
+                <div class="topic-info">
+                    <h3>Product Updates</h3>
+                    <span class="status-text">Notifications: Disabled</span>
+                </div>
+                <div class="topic-actions">
+                    <button type="button" class="subscribe-btn">Subscribe</button>
+                    <button type="button" class="unsubscribe-btn">Unsubscribe</button>
+                    <button type="button" class="remove-btn">Remove</button>
+                </div>
+            </article>
+
+            <article class="topic-card">
+                <div class="topic-info">
+                    <h3>Security Alerts</h3>
+                    <span class="status-text">Notifications: Disabled</span>
+                </div>
+                <div class="topic-actions">
+                    <button type="button" class="subscribe-btn">Subscribe</button>
+                    <button type="button" class="unsubscribe-btn">Unsubscribe</button>
+                    <button type="button" class="remove-btn">Remove</button>
+                </div>
+            </article>
+
+            <article class="topic-card">
+                <div class="topic-info">
+                    <h3>Weekly Tech Newsletter</h3>
+                    <span class="status-text">Notifications: Disabled</span>
+                </div>
+                <div class="topic-actions">
+                    <button type="button" class="subscribe-btn">Subscribe</button>
+                    <button type="button" class="unsubscribe-btn">Unsubscribe</button>
+                    <button type="button" class="remove-btn">Remove</button>
+                </div>
+            </article>
+
+            <article class="topic-card">
+                <div class="topic-info">
+                    <h3>Webinar &amp; Workshop Invites</h3>
+                    <span class="status-text">Notifications: Disabled</span>
+                </div>
+                <div class="topic-actions">
+                    <button type="button" class="subscribe-btn">Subscribe</button>
+                    <button type="button" class="unsubscribe-btn">Unsubscribe</button>
+                    <button type="button" class="remove-btn">Remove</button>
+                </div>
+            </article>
+
+            <article class="topic-card">
+                <div class="topic-info">
+                    <h3>Special Offers &amp; Discounts</h3>
+                    <span class="status-text">Notifications: Disabled</span>
+                </div>
+                <div class="topic-actions">
+                    <button type="button" class="subscribe-btn">Subscribe</button>
+                    <button type="button" class="unsubscribe-btn">Unsubscribe</button>
+                    <button type="button" class="remove-btn">Remove</button>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>Assignment 9 - Q6 Event Subscription Panel</p>
+    </footer>
+
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="Q6.js"></script>
+</body>
+</html>

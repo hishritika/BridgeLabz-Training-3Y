@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Q2 - Product Highlight</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 250px);
+            gap: 16px;
+        }
+        .product-card {
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            padding: 15px;
+            background-color: #ffffff;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+        /* Class toggled when a product card is clicked */
+        .product-card.highlighted {
+            background-color: #fef08a;
+        }
+        .fav-btn {
+            padding: 5px 10px;
+            border: 1px solid #999;
+            background-color: #f4f4f4;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 8px;
+        }
+        /* Class toggled when Favorite button is clicked */
+        .fav-btn.selected {
+            background-color: #dc2626;
+            color: #ffffff;
+            border-color: #dc2626;
+        }
+        .extra-details {
+            display: none;
+            margin-top: 10px;
+            padding-top: 8px;
+            border-top: 1px dashed #aaa;
+            font-size: 13px;
+            color: #333;
+        }
+        .stock-tag {
+            font-size: 12px;
+            font-weight: bold;
+        }
+        footer {
+            margin-top: 25px;
+            font-size: 13px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>E-Commerce Product Store</h1>
+        <p>Click a product to highlight it, hover for extra details, or mark your favorites.</p>
+    </header>
+
+    <main>
+        <section class="product-grid" aria-label="Product List">
+            <!-- Product 1: Discounted & In Stock -->
+            <article class="product-card" data-discount="true" data-stock="in-stock">
+                <h3>Wireless Headphones</h3>
+                <p>Price: ₹2,499 (20% OFF)</p>
+                <p class="stock-tag">Status: In Stock</p>
+                <button type="button" class="fav-btn">&#9829; Favorite</button>
+                <div class="extra-details">
+                    <p>Battery: 30 Hours | Bluetooth 5.3 | 1 Year Warranty</p>
+                </div>
+            </article>
+
+            <!-- Product 2: No Discount & In Stock -->
+            <article class="product-card" data-discount="false" data-stock="in-stock">
+                <h3>Mechanical Keyboard</h3>
+                <p>Price: ₹3,200</p>
+                <p class="stock-tag">Status: In Stock</p>
+                <button type="button" class="fav-btn">&#9829; Favorite</button>
+                <div class="extra-details">
+                    <p>Blue Switches | RGB Backlight | USB-C Detachable Cable</p>
+                </div>
+            </article>
+
+            <!-- Product 3: Discounted & Out of Stock -->
+            <article class="product-card" data-discount="true" data-stock="out-of-stock">
+                <h3>Smart Fitness Watch</h3>
+                <p>Price: ₹1,999 (35% OFF)</p>
+                <p class="stock-tag">Status: Out of Stock</p>
+                <button type="button" class="fav-btn">&#9829; Favorite</button>
+                <div class="extra-details">
+                    <p>AMOLED Display | Heart Rate Monitor | Water Resistant</p>
+                </div>
+            </article>
+
+            <!-- Product 4: No Discount & In Stock -->
+            <article class="product-card" data-discount="false" data-stock="in-stock">
+                <h3>Laptop Cooling Pad</h3>
+                <p>Price: ₹1,150</

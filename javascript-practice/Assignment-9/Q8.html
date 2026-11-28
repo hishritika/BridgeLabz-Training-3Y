@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Q8 - Dynamic Blog Posts</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+        }
+        main {
+            max-width: 760px;
+        }
+        .admin-panel {
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            padding: 16px;
+            background-color: #f8fafc;
+            margin-bottom: 20px;
+        }
+        .control-group {
+            margin-bottom: 12px;
+        }
+        input[type="text"] {
+            padding: 8px;
+            margin-right: 8px;
+            margin-bottom: 6px;
+            border: 1px solid #94a3b8;
+            border-radius: 4px;
+            width: 220px;
+        }
+        button {
+            padding: 8px 12px;
+            margin-right: 6px;
+            margin-bottom: 6px;
+            cursor: pointer;
+        }
+        .blog-post {
+            border: 1px solid #cbd5e1;
+            border-left: 5px solid #2563eb;
+            border-radius: 6px;
+            padding: 14px 16px;
+            margin-bottom: 12px;
+            background-color: #ffffff;
+            cursor: pointer;
+        }
+        /* Highlight selected post where tags will be inserted */
+        .blog-post.selected-post {
+            outline: 2px solid #2563eb;
+        }
+        /* Styling for prepended featured posts */
+        .blog-post.featured-post {
+            border-left-color: #d97706;
+            background-color: #fffbeb;
+        }
+        /* Dynamic highlight when post matches keyword */
+        .blog-post.keyword-highlight {
+            background-color: #fef08a;
+            border-color: #eab308;
+        }
+        .post-title {
+            margin: 0 0 8px 0;
+            color: #0f172a;
+        }
+        .post-content {
+            margin: 8px 0;
+            color: #334155;
+            line-height: 1.4;
+        }
+        .post-tag {
+            display: inline-block;
+            background-color: #e0e7ff;
+            color: #1e40af;
+            font-size: 12px;
+            font-weight: bold;
+            padding: 3px 8px;
+            border-radius: 12px;
+            margin: 4px 6px 4px 0;
+        }
+        footer {
+            margin-top: 20px;
+            font-size: 13px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Blog Admin Dashboard</h1>
+        <p>Create, feature, tag, highlight, and manage blog posts dynamically with jQuery.</p>
+    </header>
+
+    <main>
+        <!-- Admin Controls Section -->
+        <section class="admin-panel" aria-label="Blog Management Controls">
+            <div class="control-group">
+                <input type="text" id="postTitleInput" placeholder="Enter post title...">
+                <input type="text" id="postContentInput" placeholder="Enter post content...">
+                <button type="button" id="addPostBtn">Add New Post</button>
+                <button type="button" id="prependFeaturedBtn">Prepend Featured Post</button>
+                <button type="button" id="removeLastBtn">Remove Last Post</button>
+            </div>
+
+            <div class="control-group">
+                <input type="text" id="tagInput" placeholder="Enter tag (e.g., #jQuery)...">
+                <button type="button" id="addTagBeforeBtn">Add Tag Before Content</button>
+                <button type="button" id="addTagAfterBtn">Add Tag After Content</button>
+                <small>(Click any post below to select it for tagging)</small>
+            </div>
+
+            <div class="control-group" style="margin-bottom: 0;">
+                <input type="text" id="keywordInput" placeholder="Keyword to highlight (e.g., JavaScript)...">
+                <button type="button" id="highlightKeywordBtn">Highlight Keyword</button>
+                <button type="button" id="clearHighlightBtn">Clear Highlight</button>
+            </div>
+        </section>
+
+        <!-- Blog Posts Feed (5 initial posts) -->
+        <section id="blogPostsList" aria-label="Blog Posts">
+            <article class="blog-post selected-post">
+                <h3 class="post-title">1. Getting Started with Modern JavaScript</h3>
+                <p class="post-content">Learn ES6+ syntax, arrow functions, and DOM manipulation essentials for interactive web apps.</p>
+            </article>
+
+            <article class="blog-post">
+                <h3 class="post-title">2. Mastering jQuery DOM Traversal</h3>
+                <p class="post-content">Use jQuery methods like parent, children, siblings, and find to navigate HTML elements easily.</p>
+            </article>
+
+            <article class="blog-post">
+                <h3 class="post-title">3. Semantic HTML5 Best Practices</h3>
+                <p class="post-content">Structure your web pages cleanly with header, main, section, article, and footer tags.</p>
+            </article>
+
+            <article class="blog-post">
+                <h3 class="post-title">4. Responsive Layouts with CSS Grid</h3>
+                <p class="post-content">Build clean two-dimensional page grids that adapt smoothly across desktop and mobile screens.</p>
+            </article>
+
+            <article class="blog-post">
+                <h3 class="post-title">5. Git Branching Workflow for Teams</h3>
+                <p class="post-content">Keep feature branches organized and push clean commits to GitHub repositories.</p>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>Assignment 9 - Q8 Dynamic Blog Posts</p>
+    </footer>
+
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="Q8.js"></script>
+</body>
+</html>
