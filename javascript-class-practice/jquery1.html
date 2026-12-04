@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comments Table</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+</head>
+<body>
+    <button id="btn">Get Data</button>
+    <br><br>
+
+    <table border="3" cellpadding="15">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Body</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+    </table>
+
+    <script>
+        let data = [];
+
+        $("#btn").click(function () {
+            $.ajax({
+                url: "https://jsonplaceholder.typicode.com/comments",
+                method: "GET",
+                success: function (res) {
+                    data = res;
+                    $("#tbody").empty();
+
+                    data.forEach(element => {
+                        let row = `
+                            <tr>
+                                <td>${element?.id}</td>
+                                <td>${element?.name}</td>
+                                <td>${element?.email}</td>
+                                <td>${element?.body}</td>
+                                <td><button class="delete-btn">Delete</button></td>
+                            </tr>
+                        `;
+                        $("#tbody").append(row);
+                    });
+                },
+                error: function (err) {
+                    console.error("Failed to fetch data:", err);
+                }
+            });
+        });
+
+        // Event delegation to handle Delete clicks on dynamically added rows
+        $("#tbody").on("click", ".delete-btn", function () {
+            $(this).closest("tr").remove();
+        });
+    </script>
+</body>
+</html>

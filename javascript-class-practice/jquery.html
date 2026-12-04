@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .active{
+            height: 230px;
+            width: 230px;
+            background-color: red;
+        }
+    </style>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script&gt;
+</head>
+<body>
+    <h1 id="h1">HII</h1>
+    <p class="abc">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Qui voluptate soluta autem praesentium rem commodi ducimus, sapiente ipsam enim iusto ut quaerat,
+         aspernatur quisquam id molestias deserunt atque ea voluptatum!</p>
+         <h2 id="h2">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Necessitatibus qui, saepe libero vero modi alias ipsam reprehenderit eaque amet illo maxime
+         sunt molestias dolore et nesciunt dolorem possimus? Vel, veniam!</h2>
+         <button id="btn">click me</button>
+         <div class="active" id="div1">
+
+         </div>
+         <input type="text" id="inp" placeholder="Enter the data"/>
+    <script>
+        $("#inp").keydown(function(){
+             let a = $("#inp").val()
+            console.log("key down", a);
+        })
+
+   $("#div1").dblclick(function(){
+      $(this).hide()
+   })
+    $("#div1").mouseenter(function(){
+        $(this).css({
+             "height": "270px",
+            "width": "280px",
+            "background-color": "green"
+        })
+
+    })
+    $("#div1").mouseleave(function(){
+         $(this).css({
+             "height": "230px",
+            "width": "230px",
+            "background-color": "red"
+        })
+
+    })
+
+        $(document).ready(function(){
+            $("#btn").click(function(){
+                   $("#h1").hide()
+                   $(".abc").css({
+                    "color":"green",
+                    "font-size":"30px"
+                   })
+               
+            })
+        })
+         
+       
+
+    </script>
+</body>
+</html>
